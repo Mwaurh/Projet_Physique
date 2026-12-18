@@ -17,6 +17,7 @@ Projet réalisé dans le cadre de l'UE **HAI7241** (session 20262027) autour de 
 ```bash
 pip install matplotlib mplcursors
 ```
+Les 3 scripts doivent être téléchargés dans le même dossier.
 
 ## Format d'entrée
 
@@ -25,10 +26,11 @@ Le fichier doit être dans le même dossier que les scripts.
 
 ## Gestion des erreurs 
 
-`main.sh` vérifie l'existence du fichier, refuse un pas négatif ou nul et stoppe l'exécution si une erreur survient.
+`main.sh` vérifie l'existence du fichier dans le dossier courant, refuse un pas négatif ou nul et stoppe l'exécution si une erreur survient.
 
 ## Utilisation
 
+Pour commencer, assurez-vous de bien vous déplacer dans le terminal dans le dossier avec tous les scripts.
 Ajouter la permission d'exécuter le fichier (une seule fois) :
 
 ```bash
@@ -58,6 +60,7 @@ Le programme `main.sh` se termine une fois que les deux fenêtres de graphes son
 `intensite.py` génère un fichier texte nommé `Données_Pas_<pas>.txt` contenant :
 - un en-tête rappelant le pas utilisé ;
 - pour chaque fenêtre `(borne_inf, borne_sup)` : le nombre de mesures, le minimum, le maximum et la moyenne.
+Ce fichier peut être consulté dès qu'il a fini d'enregistrer les données (il sera indiqué dans le terminal : "Données enregistrées dans Données_Pas_<pas>.txt"). Il se trouvera dans le dossier courant. 
 
 ## Visualisation
 
