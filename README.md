@@ -50,8 +50,9 @@ Exemples :
 ./main.sh Spectre_photoluminescence.txt 2,5
 ```
 
-Pendant l'exécution de `recherche_plot.py`, renseignez les bornes souhaitées dans le terminal (exemple: `780` puis `820`).
-
+Pendant l'exécution de `recherche_plot.py`, renseignez les bornes de longueur d'onde souhaitées dans le terminal pour regarder des valeurs plus précisément (exemple: `780` puis `820`).
+Le programme `main.sh` se termine une fois que les deux fenêtres de graphes sont fermées.
+ 
 ## Format des sorties
 
 `intensite.py` génère un fichier texte nommé `Données_Pas_<pas>.txt` contenant :
