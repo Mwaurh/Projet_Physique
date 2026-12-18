@@ -3,7 +3,6 @@
 
 import sys
 import matplotlib.pyplot as plt
-from matplotlib.widgets import RangeSlider, Button, CheckButtons
 import mplcursors
 from intensite import read_data
 
