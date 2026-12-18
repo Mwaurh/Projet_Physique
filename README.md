@@ -1,6 +1,6 @@
 # Projet Physique : Analyse d'un spectre de photoluminescence
 
-Projet réalisé dans le cadre de l'UE **HAI7241** (session 20262027) autour de l'analyse et de la visualisation d'un spectre de photoluminescence (émission de puits quantiques de GaAs dans AlGaAs, avec un pic principal autour de 800805 nm).
+Projet réalisé dans le cadre de l'UE **HAI7241** (session 20262027) autour de l'analyse et de la visualisation d'un spectre de photoluminescence (émission de puits quantiques de GaAs dans AlGaAs, avec un pic principal autour de 800-805 nm).
 
 ## Structure du projet
 
