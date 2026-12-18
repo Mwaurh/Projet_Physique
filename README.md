@@ -5,7 +5,7 @@ Projet réalisé dans le cadre de l'UE **HAI7241** (session 20262027) autour de 
 ## Structure du projet
 
 - `main.sh` : point d'entrée Bash qui valide les arguments, définit le pas par défaut (`10` nm) et enchaîne l'exécution des scripts Python.
-- `intensite.py` : parcourt le spectre, regroupe les intensités par fenêtres de longueur d'onde dans un dictionnaire, calcule les statistiques globales (nombre de valeurs, minimum, maximum, moyenne) et par fenêtre, exporte un fichier récapitulatif et affiche le spectre global.
+- `intensite.py` : parcourt le spectre, regroupe les intensités par fenêtres de longueur d'onde dans un dictionnaire, calcule les statistiques globales par fenêtre, exporte un fichier récapitulatif et affiche le spectre global.
 - `recherche_plot.py` : filtre un intervalle `[w_min, w_max]` saisi par l'utilisateur et affiche le spectre sur l'intervalle avec les statistiques correspondantes.
 
 ## Prérequis
@@ -21,8 +21,9 @@ Les 3 scripts doivent être téléchargés dans le même dossier.
 
 ## Format d'entrée
 
-Le fichier d'entrée attendu doit contenir deux colonnes : longueur d'onde en nm et intensité en coups (l'en-tête est ignoré, virgule ou point acceptés pour les nombres décimaux, valeurs NaN/inf ignorées).
-Le fichier doit être dans le même dossier que les scripts. 
+Le fichier d'entrée attendu doit contenir deux colonnes : **longueur d'onde en nm** et **intensité en coups** (l'en-tête est ignoré, virgule ou point acceptés pour les nombres décimaux, valeurs NaN/inf ignorées).
+
+**Attention** : Le fichier doit être dans le même dossier que les scripts. 
 
 ## Gestion des erreurs 
 
@@ -65,6 +66,7 @@ Ce fichier peut être consulté dès qu'il a fini d'enregistrer les données (il
 ## Visualisation
 
 `intensite.py` génère un graphe de l'intensité en fonction de la longueur d'onde sur l'ensemble des valeurs données pour avoir une vue globale.
+
 `recherche_plot.py` génère un graphe de l'intensité en fonction de la longueur d'onde sur l'intervalle de valeurs renseigné pour avoir une vue zoomée.
 Une infobulle au survol est présente sur les deux graphes pour avoir les coordonnées de chaque point.
 
