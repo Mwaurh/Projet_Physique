@@ -7,6 +7,7 @@ Projet réalisé dans le cadre de l'UE **HAI7241** (session 20262027) autour de 
 - `main.sh` : point d'entrée Bash qui valide les arguments, définit le pas par défaut (`10` nm) et enchaîne l'exécution des scripts Python.
 - `intensite.py` : parcourt le spectre, regroupe les intensités par fenêtres de longueur d'onde dans un dictionnaire, calcule les statistiques globales par fenêtre, exporte un fichier récapitulatif et affiche le spectre global.
 - `recherche_plot.py` : filtre un intervalle `[w_min, w_max]` saisi par l'utilisateur et affiche le spectre sur l'intervalle avec les statistiques correspondantes.
+- `Spectre_Photoluminescence.txt` : exemple de fichier d'entré attendu.
 
 ## Prérequis
 
