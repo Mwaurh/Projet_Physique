@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-# Vérification des arguments
+### Vérification des arguments
 if [ "$#" -lt 1 ];
 then
 	echo "Veuillez tapez : $0 <fichier> [pas]"
@@ -29,7 +29,7 @@ then
 	exit 1
 fi
 
-# Appeler les scripts python
+### Appeler les scripts python
 TMPDIR_SYNC=$(mktemp -d)
 READY="$TMPDIR_SYNC/ready"
 trap 'rm -rf "$TMPDIR_SYNC"' EXIT
@@ -37,7 +37,7 @@ trap 'rm -rf "$TMPDIR_SYNC"' EXIT
 python3 intensite.py "$FILE" "$PAS" "$READY" &
 PID=$!
 
-# Attend soit la fin du calcul (fichier READY créé), soit un crash/arrêt du script
+### Attente du fichier READY ou crash
 while [ ! -f "$READY" ] && kill -0 "$PID" 2>/dev/null; do
     sleep 0.2
 done
@@ -49,4 +49,5 @@ if [ ! -f "$READY" ]; then
 fi
 
 python3 recherche_plot.py "$FILE"
+wait
 
